@@ -1,4 +1,14 @@
 {
-  "updated": "2026-11-29",
-  "seasons": []
+  "updated": "2026-11-30",
+  "seasons": [
+    {
+      "season": "winter 2026-27",
+      "days_scored": 0,
+      "alert_days": 0,
+      "peaks_so_far": [],
+      "peaks_caught": 0,
+      "peaks_missed": [],
+      "note": "season still running, top 5 can still change"
+    }
+  ]
 }
