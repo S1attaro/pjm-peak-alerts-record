@@ -15,7 +15,7 @@ This repo is the public, timestamped record of every call. The model itself is p
 |---|---|---|---|---|---|
 | winter 2026-27 | 4 | 0 | 0 | 4 | season still running, top 5 can still change |
 
-Updated 2026-12-05. Details: [`scorecard.json`](scorecard.json).
+Updated 2026-12-06. Details: [`scorecard.json`](scorecard.json).
 
 ## How to check the record
 
