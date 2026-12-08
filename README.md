@@ -13,9 +13,9 @@ This repo is the public, timestamped record of every call. The model itself is p
 
 | Season | Days scored | Alert days | Peaks caught | Peaks missed | Note |
 |---|---|---|---|---|---|
-| winter 2026-27 | 4 | 0 | 0 | 4 | season still running, top 5 can still change |
+| winter 2026-27 | 5 | 0 | 0 | 5 | season still running, top 5 can still change |
 
-Updated 2026-12-07. Details: [`scorecard.json`](scorecard.json).
+Updated 2026-12-08. Details: [`scorecard.json`](scorecard.json).
 
 ## How to check the record
 
