@@ -1,0 +1,48 @@
+{
+  "days": [
+    {
+      "call": "NO ALERT",
+      "date": "2026-12-05",
+      "days_ahead": 1,
+      "peak_chance": 0.0,
+      "status": "winter"
+    },
+    {
+      "call": "-",
+      "date": "2026-12-06",
+      "days_ahead": 2,
+      "peak_chance": 0.0,
+      "status": "winter"
+    },
+    {
+      "call": "-",
+      "date": "2026-12-07",
+      "days_ahead": 3,
+      "peak_chance": 0.0,
+      "status": "winter"
+    },
+    {
+      "call": "-",
+      "date": "2026-12-08",
+      "days_ahead": 4,
+      "peak_chance": 0.0,
+      "status": "winter"
+    },
+    {
+      "call": "-",
+      "date": "2026-12-09",
+      "days_ahead": 5,
+      "peak_chance": 0.0,
+      "status": "winter"
+    },
+    {
+      "call": "-",
+      "date": "2026-12-10",
+      "days_ahead": 6,
+      "peak_chance": 0.0,
+      "status": "winter"
+    }
+  ],
+  "model_version": "v1.1 (frozen 2026-10-24)",
+  "run_date": "2026-12-04"
+}

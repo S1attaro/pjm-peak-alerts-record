@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "seasons": [
     {
       "season": "winter 2026-27",
-      "days_scored": 7,
+      "days_scored": 8,
       "alert_days": 0,
       "peaks_so_far": [
         "2026-12-01",
         "2026-12-02",
-        "2026-12-03",
         "2026-12-08",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10"
       ],
       "peaks_caught": 0,
       "peaks_missed": [
         "2026-12-01",
         "2026-12-02",
-        "2026-12-03",
         "2026-12-08",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10"
       ],
       "note": "season still running, top 5 can still change"
     }
